@@ -2,25 +2,77 @@ function Home() {
   return (
     <div
       style={{
-        textAlign: "center",
-        marginTop: "80px",
+        padding: "40px",
+        fontFamily: "Arial, sans-serif",
       }}
     >
-      <h1>Welcome</h1>
+      <h1 style={{ textAlign: "center" }}>
+        การคำนวณกำไร/ขาดทุนเป็นเปอร์เซ็นต์
+      </h1>
 
-      <h2>Profit / Loss Calculator</h2>
+      <h2
+        style={{
+          textAlign: "center",
+          marginTop: "30px",
+          marginBottom: "50px",
+        }}
+      >
+        สูตรมีดังนี้
+      </h2>
 
-      <p style={{ marginTop: "20px" }}>
-        โปรแกรมคำนวณกำไรและขาดทุนเป็นเปอร์เซ็นต์
-      </p>
+      <table
+        style={{
+          margin: "0 auto",
+          fontSize: "24px",
+          fontWeight: "bold",
+          borderCollapse: "collapse",
+        }}
+      >
+        <tbody>
+          <tr>
+            <td></td>
+            <td
+              style={{
+                textAlign: "center",
+                paddingBottom: "5px",
+              }}
+            >
+              ราคาขาย - ราคาทุน
+            </td>
+            <td></td>
+          </tr>
 
-      <h3 style={{ marginTop: "30px" }}>
-        สูตร
-      </h3>
+          <tr>
+            <td
+              style={{
+                paddingRight: "20px",
+                whiteSpace: "nowrap",
+              }}
+            >
+              เปอร์เซ็นต์กำไร/ขาดทุน =
+            </td>
 
-      <p>
-        (ราคาขาย - ราคาทุน) / ราคาทุน × 100%
-      </p>
+            <td
+              style={{
+                borderTop: "2px solid black",
+                textAlign: "center",
+                minWidth: "300px",
+              }}
+            >
+              ราคาทุน
+            </td>
+
+            <td
+              style={{
+                paddingLeft: "20px",
+                whiteSpace: "nowrap",
+              }}
+            >
+              × 100%
+            </td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   );
 }
